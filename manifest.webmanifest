@@ -1,0 +1,19 @@
+{
+  "name": "Baraza",
+  "short_name": "Baraza",
+  "description": "Karimi's personal assistant",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#15173A",
+  "theme_color": "#15173A",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "What should I do today?", "url": "/?q=What%20should%20I%20do%20today%3F" },
+    { "name": "Youngstar CRM", "url": "/?q=Where%20are%20we%20with%20the%20Youngstar%20CRM%3F" }
+  ]
+}
